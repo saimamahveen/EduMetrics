@@ -1,4 +1,5 @@
-EduMetrics – Student Performance Analytics Dashboard 📊
+EduMetrics :Student Performance Analytics Dashboard 📊
+
 📌 Project Overview
 EduMetrics is a Python-based Student Performance Analytics Dashboard designed to simplify academic data management and help analyse student performance through interactive visualizations.
 
