@@ -66,7 +66,7 @@ Follow these steps to run the project locally.
 **Step 1: Clone the repository**
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/saimamahveen/EduMetrics>
 ```
 
 **Step 2: Navigate to the project folder**
@@ -84,7 +84,7 @@ pip install streamlit pandas plotly
 **Step 4: Run the application**
 
 ```bash
-streamlit run <your-app-file>.py
+streamlit run <>.py
 ```
 
 Replace `<your-app-file>` with the actual name of your Python application file.
