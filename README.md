@@ -84,7 +84,7 @@ pip install streamlit pandas plotly
 **Step 4: Run the application**
 
 ```bash
-streamlit run <>.py
+streamlit run <https://github.com/saimamahveen/EduMetrics/blob/main/app.py>.py
 ```
 
 Replace `<your-app-file>` with the actual name of your Python application file.
@@ -114,7 +114,7 @@ The dashboard will open in your default web browser.
 
 The EduMetrics dashboard is deployed using **Streamlit Community Cloud**, making the application accessible online.
 
-**Live Application:** [Add your Streamlit deployment link here]
+**Live Application:** []
 
 ## 👩‍💻 Project Information
 
